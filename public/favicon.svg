@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="辣辣卡路里助手">
+  <!-- 32x32 favicon: larger kcal, tighter plate -->
+  <rect width="32" height="32" rx="7" fill="#22C55E"/>
+  <circle cx="16" cy="17.5" r="9.5" fill="#FFFFFF"/>
+  <text
+    x="16"
+    y="20.5"
+    text-anchor="middle"
+    fill="#22C55E"
+    font-family="system-ui, -apple-system, BlinkMacSystemFont, sans-serif"
+    font-size="10"
+    font-weight="900"
+    letter-spacing="-0.45"
+  >kcal</text>
+</svg>
